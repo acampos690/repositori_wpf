@@ -5,9 +5,14 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Primera_Interficie_WPF"
         mc:Ignorable="d"
-        Title="PrimeraProva" Height="600" Width="400">
-    <Grid>
-        <TextBlock HorizontalAlignment="Center" Margin="0,210,0,0" TextWrapping="Wrap" Text="TextBlock" VerticalAlignment="Top" RenderTransformOrigin="0.476,0.653"/>
+        Title="PrimeraProva" Height="600" Width="525">
+    <StackPanel>
+        <Label Content="Nom"></Label>
+        <TextBox Width="523" Height="30" Text="{Binding Path=nom, Mode=TwoWay}"></TextBox>
+        <Label Content="Cognom"></Label>
+        <TextBox Width="523" Height="30" Text="{Binding Path=cognom, Mode=TwoWay}"></TextBox>
+        <Label Content="Nom Complet"></Label>
+        <TextBox Width="523" Height="30" Text="{Binding Path=nom_complet, Mode=TwoWay}"></TextBox>
 
-    </Grid>
+    </StackPanel>
 </Window>

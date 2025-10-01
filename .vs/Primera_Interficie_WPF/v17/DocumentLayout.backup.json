@@ -7,7 +7,7 @@
       "RelativeMoniker": "D:0:0:{27F98082-F40E-4D70-903C-1DEF13A370C5}|Primera_Interficie_WPF\\Primera_Interficie_WPF.csproj|solutionrelative:primera_interficie_wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{27F98082-F40E-4D70-903C-1DEF13A370C5}|Primera_Interficie_WPF\\Primera_Interficie_WPF.csproj|c:\\users\\alex campos\\documents\\dam2\\programaci\u00F3 de videojocs 2d i 3d\\primera_interficie_wpf\\primera_interficie_wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{27F98082-F40E-4D70-903C-1DEF13A370C5}|Primera_Interficie_WPF\\Primera_Interficie_WPF.csproj|C:\\Users\\Alex Campos\\Documents\\DAM2\\Programaci\u00F3 de Videojocs 2D i 3D\\Primera_Interficie_WPF\\primera_interficie_wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{27F98082-F40E-4D70-903C-1DEF13A370C5}|Primera_Interficie_WPF\\Primera_Interficie_WPF.csproj|solutionrelative:primera_interficie_wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -42,8 +42,7 @@
               "RelativeToolTip": "Primera_Interficie_WPF\\MainWindow.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-01T15:20:45.578Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-01T15:20:45.578Z"
             }
           ]
         }
